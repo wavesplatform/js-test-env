@@ -1,4 +1,17 @@
 # Testing environment form WAVES blockchain
+### Package entry points
+
+Import `@waves/js-test-env` to install the test helpers globally. To install them on a separate object, use the public `augment` entry point.
+
+```typescript
+import augment from '@waves/js-test-env/augment';
+
+const context = { env: { CHAIN_ID: 'T' } };
+augment(context);
+```
+
+Build and pack from the repository root with `npm pack`. Run `npm test` to check the packaged entry points, including the legacy file paths.
+
 ### How to ?
 
 Import package and write typescript/javascript code, interacting with waves blockchain. Package contains all global type definitions.
