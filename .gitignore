@@ -489,3 +489,4 @@ jspm_packages/
 dist
 build
 tsconfig.tsbuildinfo
+/index.d.ts
